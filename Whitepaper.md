@@ -5,7 +5,7 @@ Preview implementation : [P2p UX Demo:]( https://www.youtube.com/watch?v=ydqsLi2
 
 ---
 
-    
+
 ## Pokereum: An Efficient Smart Contract Dependent Decentralized (Slightly Outdated )     
 <center>Publication Date Jan 2014</center>      
 <center>[Previous Daft Location and discussion](https://docs.google.com/document/d/1vxjxE-7QMAvo95UzhWftWJ3Ke_gAoNLTQQEudNeUQeY/edit)</center>          
