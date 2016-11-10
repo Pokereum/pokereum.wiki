@@ -18,11 +18,11 @@ Preview implementation : [P2p UX Demo:]( https://www.youtube.com/watch?v=ydqsLi2
 <center>www.pokereum.io</center>
 **Contributors**: Patrick Mazzota
 
-**Technical Advisors:** , (TBD)
+## **Technical Advisors:** , (TBD)
 
-Version: 0.4.0
+## Version: 0.4.0
 
-**Abstract.** A secure peer-to-peer (p2p) version of traditional online
+****Abstract.**** A secure peer-to-peer (p2p) version of traditional online
 poker would allow trustless and provably fair poker games. This p2p
 approach would reduce the overall cost to players and add more value
 through incentive schemes designed to reward higher player
